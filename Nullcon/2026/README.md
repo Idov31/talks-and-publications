@@ -1,6 +1,6 @@
 # Nullcon Berlin 2026
 
-You can view the talk [here](https://www.youtube.com/watch?v=s22wW8I_Jxk).
+You can view the talk [here](https://www.youtube.com/watch?v=X-ppGXJBtDQ).
 
 ## Description
 
